@@ -29,6 +29,7 @@ header {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: space-between;
     gap: 1rem;
     padding: 1rem 1.25rem;
     border-bottom: 0.1rem dashed var(--cor-bordas);
@@ -42,20 +43,53 @@ header h1 {
     color: var(--cor-titulos);
 }
 
-header > nav > ul {
+header button {
+    padding: 0.5rem 1.25rem;
+    border: 0.1rem solid var(--cor-titulos);
+    border-radius: 999px;
+    font-family: 'Lato';
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--cor-titulos);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+header nav {
+    display: none;
+}
+
+header nav.aberto {
+    display: block;
+    width: 100%;
+}
+
+header ul {
     display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
     list-style: none;
 }
 
-header > nav > ul > li > a {
-    color: #E8C99A;
-    font-size: 22px;
+header a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-family: 'Lato';
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--cor-titulos);
     text-decoration: none;
-    padding: 8px;
+    transition: background-color 0.3s; 
 }
 
-header > nav > ul > li > a:hover {
-    color: #FAF3EB;
+header a:hover {
+    background-color: var(--cor-detalhes);
+}
+
+header a[aria-current="page"] {
+    color: var(--cor-fundo);
+    background-color: var(--cor-titulos);
 }
 
 main {
@@ -458,8 +492,22 @@ footer > p > a:hover {
         font-size: 1.875rem;
     }
 
+    header button {
+        display: none;
+    }
+
     header nav {
-        margin-left: auto;
+        display: block;
+    }
+
+    header ul {
+        flex-direction: row;
+        gap: 0.5rem;
+    }
+
+    header a {
+        padding: 0.65rem 1.25rem;
+        font-size: 1.0625rem;
     }
 }
  
