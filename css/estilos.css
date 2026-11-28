@@ -25,28 +25,21 @@ body {
     flex-direction: column; 
 }
 
-
 header {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    background-color: #3B1F0E;
-    padding: 10px;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 0.1rem dashed var(--cor-bordas);
     font-family: 'Playfair Display';
-    position: fixed;
-    top: 0;
-    left: 0%;
-    width: 100%;
-    z-index: 1000;
-
+    background-color: var(--cor-fundo);
 }
 
-header > h1 {
-    color: #FAF3EB;
-    padding: 8px;
-}
-
-header > nav {
-    margin-left: auto;
+header h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-titulos);
 }
 
 header > nav > ul {
@@ -66,7 +59,6 @@ header > nav > ul > li > a:hover {
 }
 
 main {
-    padding-top: 79px;
     flex: 1;
 }
 
@@ -461,26 +453,17 @@ footer > p > a:hover {
     color: #E8C99A;
 }
 
+@media (min-width: 48rem) {
+    header h1 {
+        font-size: 1.875rem;
+    }
+
+    header nav {
+        margin-left: auto;
+    }
+}
+ 
 @media (max-width: 768px) {
-
-    header {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        padding: 15px;
-    }
-
-    header > nav {
-        margin-left: 0;
-        margin-top: 10px;
-    }
-
-    header > nav > ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-    }
-
     .diferenciais-section {
         width: 100%;
         padding: 0;
@@ -526,10 +509,6 @@ footer > p > a:hover {
 }
 
 @media (max-width: 480px) {
-    main {
-        padding-top: 160px;
-    }
-
     .hero > h2 {
         font-size: 24px;
     }

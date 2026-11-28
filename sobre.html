@@ -15,10 +15,13 @@
 <body>
     <header>
         <h1>Café Velvet</h1>
-        <nav>
+
+        <button type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">Menu</button>
+
+        <nav id="menu-principal">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="sobre.html" aria-current="page">Sobre</a></li>
                 <li><a href="cardapio.html">Cardápio</a></li>
                 <li><a href="galeria.html">Galeria</a></li>
                 <li><a href="contato.html">Contato</a></li>
