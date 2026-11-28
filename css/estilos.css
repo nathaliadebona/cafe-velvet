@@ -1,3 +1,15 @@
+:root {
+    --cor-fundo: #FBF4EA;
+    --cor-fundo-alt: #F4E8D6;
+    --cor-detalhes: #EBD7B9;
+    --cor-destaques: #C8864E;
+    --cor-links-precos: #A9552F;
+    --cor-titulos: #3B1F0E;
+    --cor-texto: #2C1A0E;
+    --cor-texto-suave: #6B4A36;
+    --cor-bordas: #D9BE98;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,8 +18,8 @@
 
 body {
     font-family: 'Lato', sans-serif;
-    color: #2C1A0E;
-    background-color: #FAF3EB;  
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);  
     min-height: 100vh;
     display: flex;  
     flex-direction: column; 
