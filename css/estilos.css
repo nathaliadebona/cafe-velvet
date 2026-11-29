@@ -114,20 +114,21 @@ main {
     font-size: 20px;
 }
 
-.hero > a {
+.botao {
     display: inline-block;
-    padding: 10px 20px;
-    background-color: #C8864E;
-    color: #FAF3EB;
+    padding: 1rem 1.875rem;
+    border-radius: 999px;
+    font-family: 'Lato';
+    font-size: 1.0625rem;
     font-weight: bold;
     text-decoration: none;
-    border-radius: 12px;
-    transition: background-color 0.4s, color 0.4s;
+    color: var(--cor-fundo);
+    background-color: var(--cor-titulos);
+    transition: background-color 0.3s;
 }
 
-.hero > a:hover {
-    background-color: #E8C99A;
-    color: #3B1F0E;
+.botao:hover {
+    background-color: var(--cor-links-precos);
 }
 
 .diferenciais-section {
