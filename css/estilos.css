@@ -343,74 +343,84 @@ main {
     color: var(--cor-texto-suave);
 }
 
+/* Visita */
 .visita {
+    padding: 0 1.25rem 4rem;
+}
+
+.visita-card {
     display: flex;
-    color: #3B1F0E;
-    text-align: center;
-    background-color: #C8864E;
-    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    max-width: 73rem;
+    margin: 0 auto;
+    border-radius: 2.25rem;
+    background-color: var(--cor-titulos);
 }
 
-.visita > figure {
-    width: 50%;
-    height: 450px;
+.visita-card figure {
+    height: 16rem;
 }
 
-.visita > figure > img {
+.visita-card img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 0% 30%;
-    overflow: hidden;
 }
 
 .visita-info {
-    text-align: center;
-    padding: 25px;
-    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2.5rem 1.75rem;
 }
 
-.visita-info > h2 {
+.visita-info h2 {
     font-family: 'Playfair Display';
-    font-size: 30px;
-    margin-bottom: 8px;
-    color: #FAF3EB;
+    font-size: 2.25rem;
+    color: var(--cor-fundo);
 }
 
-.visita-info > p {
-    font-size: 18px;
-    color: #FAF3EB;
-    margin-bottom: 30px;
+.visita-info address {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
 }
 
-.info-card {
-    display: inline-block;
-    margin-bottom: 20px;
-    padding: 5px; 
-    color: #FAF3EB;
+.visita-linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    line-height: 1.6;
+    font-size: 1.0625rem;
+    color: var(--cor-fundo);
 }
 
-.info-card > p {
-    font-size: 16px;
+.visita-linha svg {
+    flex-shrink: 0;
+    width: 1.625rem;
+    height: 1.625rem;
+    color: var(--cor-detalhes);
 }
 
-.visita-info > a {
-    display: inline-block;
-    padding: 10px 20px;
-    margin-top: 15px;
-    background-color: #3B1F0E;
-    color: #E8C99A;
-    font-weight: bold;
-    text-decoration: none;
-    border-radius: 12px;
-    transition: background-color 0.4s, color 0.4s;
+.visita-horarios ul {
+    list-style: none;
+    line-height: 1.6;
 }
 
-.visita-info > a:hover {
-    background-color: #E8C99A;
-    color: #3B1F0E;
+.visita-info .botao {
+    align-self: flex-start;
 }
 
+.botao-caramelo {
+    color: var(--cor-texto);
+    background-color: var(--cor-destaques);
+}
+
+.botao-caramelo:hover {
+    background-color: var(--cor-detalhes);
+}
 
 .sobre-texto {
     padding: 30px 0;
@@ -705,7 +715,6 @@ address {
     color: var(--cor-detalhes);
 }
 
-
 @media (min-width: 48rem) {
     header h1 {
         font-size: 1.875rem;
@@ -775,17 +784,24 @@ address {
         flex: 1;
         min-width: 0;
     }
+
+    /* Visita */
+    .visita-card {
+        flex-direction: row;
+    }
+
+    .visita-card figure {
+        flex: 1;
+        height: auto;
+    }
+
+    .visita-info {
+        flex: 1;
+        padding: 3.5rem 1.75rem;
+    }
 }
  
 @media (max-width: 768px) {
-    .visita {
-        flex-direction: column;
-    }
-
-    .visita > figure, .visita-info {
-        width: 100%;
-    }
-
     .secao-valores {
         flex-direction: column;
     }
