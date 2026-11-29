@@ -610,6 +610,27 @@ address {
         flex-direction: row;
         justify-content: space-between;
     }
+
+    /* Hero */
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        max-width: 73rem;
+        margin: 0 auto;
+        padding: 4rem 1.25rem;
+    }
+
+    .hero-texto {
+        flex: 1;
+    }
+
+    .hero-texto h2 {
+        font-size: 3.25rem;
+    }
+
+    .hero-texto p {
+        font-size: 1.2rem;
+    }
 }
  
 @media (max-width: 768px) {
