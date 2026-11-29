@@ -466,27 +466,68 @@ form > div > button:hover {
 }
 
 footer {
-    background-color: #3B1F0E;
-    color: #FAF3EB;
-    text-align: center;
-    padding: 15px;
-    margin-top: 30px;
+    padding: 4rem 1.25rem 1.75rem;
+    color: var(--cor-detalhes);
+    background-color: var(--cor-titulos);
 }
 
-footer > p {
-    font-size: 16px;
-    color: #E8C99A;
+.rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 73rem;
+    margin: 0 auto;
 }
 
-footer > p > a {
-    color: #C8864E;
+.rodape-horarios h2,
+.rodape-contato h2 {
+    margin-bottom: 0.5rem;
+    font-family: 'Playfair Display';
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--cor-fundo);
+}
+
+.rodape-marca .marca {
+    font-family: 'Playfair Display';
+    font-size: 1.875rem;
+    color: var(--cor-fundo);
+}
+
+.rodape p {
+    font-family: 'Caveat';
+    font-size: 1.625rem;
+    font-weight: 500;
+    color: var(--cor-detalhes);
+}
+
+.rodape ul {
+    list-style: none;
+    line-height: 1.6;
+}
+
+address {
+    font-style: normal;
+}
+
+.rodape-fecho {
+    max-width: 73rem;
+    margin: 2.5rem auto 0;
+    padding-top: 1.25rem;
+    border-top: 0.1rem dashed var(--cor-texto-suave);
+    font-size: 0.9375rem;
+}
+
+.rodape-fecho a {
+    color: var(--cor-destaques);
     text-decoration: none;
-    transition: color 0.4s, text-decoration 0.4s;
+    transition: color 0.3s;
 }
 
-footer > p > a:hover {
-    color: #E8C99A;
+.rodape-fecho a:hover {
+    color: var(--cor-detalhes);
 }
+
 
 @media (min-width: 48rem) {
     header h1 {
@@ -509,6 +550,11 @@ footer > p > a:hover {
     header a {
         padding: 0.65rem 1.25rem;
         font-size: 1.0625rem;
+    }
+
+    .rodape {
+        flex-direction: row;
+        justify-content: space-between;
     }
 }
  
