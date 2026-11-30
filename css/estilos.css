@@ -3,7 +3,7 @@
     --cor-fundo-alt: #F4E8D6;
     --cor-detalhes: #EBD7B9;
     --cor-destaques: #C8864E;
-    --cor-links-precos: #A9552F;
+    --cor-links-precos: #964627;
     --cor-titulos: #3B1F0E;
     --cor-texto: #2C1A0E;
     --cor-texto-suave: #6B4A36;
@@ -161,7 +161,7 @@ main {
     text-align: center;
     line-height: 1.1;
     color: var(--cor-fundo);
-    background-color: var(--cor-destaques);
+    background-color: var(--cor-links-precos);
 }
 
 .imagem-circulo,
@@ -584,6 +584,7 @@ main {
 
 .categoria figure {
     position: relative;
+    width: 100%;
     max-width: 25rem;
     min-height: 26rem;
     margin: 0 auto;
@@ -881,7 +882,7 @@ address {
 
 .rodape-fecho a {
     color: var(--cor-destaques);
-    text-decoration: none;
+    text-decoration: underline;
     transition: color 0.3s;
 }
 
