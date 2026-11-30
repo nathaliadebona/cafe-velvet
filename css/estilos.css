@@ -659,34 +659,43 @@ main {
     white-space: nowrap;
 }
 
+/* Página Galeria */
+.galeria-section {
+    max-width: 73rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 5rem;
+}
+
 .galeria {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+    columns: 1;
+    column-gap: 1.25rem;
 }
 
-.galeria > figure {
-    height: 380px;
-     overflow: hidden;
-     display: flex;
-     flex-direction: column;
+.galeria figure {
+    position: relative;
+    margin-bottom: 1.25rem;
+    break-inside: avoid;
 }
 
-.galeria > figure > img {
+.galeria img {
+    display: block;
     width: 100%;
-    flex: 1;
-    object-fit: cover;
-    min-height: 0;
-   
+    height: auto;
+    border-radius: 1.75rem;
 }
 
-.galeria > figure > figcaption {
-    text-align: center;
-    font-style: italic;
-    color: #3B1F0E;
-    padding: 8px;
-    font-size: 14px;
-    flex-shrink: 0;
+.galeria figcaption {
+    position: absolute;
+    left: 0.875rem;
+    bottom: 0.875rem;
+    max-width: calc(100% - 1.75rem);
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-family: 'Lato';
+    font-size: 0.9375rem;
+    font-weight: bold;
+    color: var(--cor-titulos);
+    background-color: var(--cor-fundo);
 }
 
 .contato {
@@ -977,17 +986,14 @@ address {
         min-width: 0;
         padding: 2.5rem 2.75rem;
     }
-}
- 
-@media (max-width: 768px) {
+
     .galeria {
-        grid-template-columns: repeat(2, 1fr);
+        columns: 2;
     }
-
 }
 
-@media (max-width: 480px) {
+@media (min-width: 64rem) {
     .galeria {
-        grid-template-columns: 1fr;
+        columns: 3;
     }
 }
