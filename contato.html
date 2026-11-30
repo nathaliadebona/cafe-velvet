@@ -32,41 +32,99 @@
     <main>
         <section class="pagina-titulo">
             <h2>Fale Conosco</h2>
-            <h3>Será um prazer receber você</h3>
         </section>
 
-        <section class="contato">
-            <h2>Informações:</h2>
-            <p>&#x1F4CD <strong>Endereço:</strong> Rua dos bobos, 0 — Centro, Florianópolis - SC</p>
-            <p>&#x1F551 <strong>Horário:</strong> Segunda a Sexta: 8h às 20h | Sábado: 9h às 21h | Domingo: 10h às 18h</p>
-            <p>&#x1F4DE <strong>Telefone:</strong> (12) 34567-8910</p>
-            <p>&#x1F4E7 <strong>E-mail:</strong> contato@cafeteria.com.br</p>
+        <section class="contato-section">
+            <div class="contato-info">
+                <h2>Informações</h2>
+                
+                <address>
+                    <div class="info-linha">
+                        <div class="icone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/>
+                                <circle cx="12" cy="10" r="2.5"/>
+                            </svg>
+                        </div>
+
+                        <div class="infos">
+                            <p class="rotulo">Endereço</p>
+                            <p>Rua das Palmeiras, 128 — Centro, Florianópolis - SC</p>
+                        </div>
+                    </div>
+
+                    <div class="info-linha">
+                        <div class="icone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path d="M12 7v5l3 2"/>
+                            </svg>
+                        </div>
+
+                        <div class="infos">
+                            <p class="rotulo">Horário</p>
+                            <p>Segunda a sexta: 8h às 20h</p>
+                            <p>Sábado: 9h às 21h • Domingo: 10h às 18h</p>
+                        </div>
+                    </div>
+
+                    <div class="info-linha">
+                        <div class="icone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>
+                            </svg>
+                        </div>
+
+                        <div class="infos">
+                            <p class="rotulo">Telefone</p>
+                            <p>(48) 3000-0000</p>
+                        </div>
+                    </div>
+
+                    <div class="info-linha">
+                        <div class="icone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <path d="M3 7l9 6 9-6"/>
+                            </svg>
+                        </div>
+
+                        <div class="infos">
+                            <p class="rotulo">E-mail</p>
+                            <p>contato@cafevelvet.com.br</p>
+                        </div>
+                    </div>
+                </address>
+
+                <figure>
+                    <img src="imagens/detalhes.webp" alt="Bancada com itens para fazer bebidas" width="788" height="1400" loading="lazy">
+                </figure>
+            </div>
+
+            <div class="contato-form">
+                <h2>Formulário de contato</h2>
+                <form action="contato.html" method="get" autocomplete="on">
+                    <div>
+                        <label for="nome">Seu nome</label>
+                        <input type="text" name="nome" id="nome" placeholder="Seu nome" required minlength="1" maxlength="25" autocomplete="on">
+                    </div>
+
+                    <div>
+                        <label for="email">Seu e-mail</label>
+                        <input type="email" name="email"  id="email" placeholder="Seu e-mail" required maxlength="30" autocomplete="on">
+                    </div>
+
+                    <div>
+                        <label for="mensagem">Sua mensagem</label>
+                        <textarea name="mensagem" id="mensagem" rows="5" cols="50" placeholder="Sua mensagem" required></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit" class="botao">Enviar Mensagem</button>
+                    </div>
+                </form>
+            </div>
         </section>
-
-        <section class="formulario">
-            <h2>Formulário de contato:</h2>
-            <form action="contato.html" method="get" autocomplete="on">
-                <div>
-                    <label for="nome">Seu nome</label>
-                    <input type="text" name="nome" id="nome" placeholder="Seu nome" required minlength="1" maxlength="25" autocomplete="on">
-                </div>
-
-                <div>
-                    <label for="email">Seu e-mail</label>
-                    <input type="email" name="email"  id="email" placeholder="Seu e-mail" required maxlength="30" autocomplete="on">
-                </div>
-
-                <div>
-                    <label for="mensagem">Sua mensagem</label>
-                    <textarea name="mensagem" id="mensagem" rows="5" cols="50" placeholder="Sua mensagem" required></textarea>
-                </div>
-
-                <div>
-                    <button type="submit">Enviar Mensagem</button>
-                </div>
-            </form>
-        </section>
-
     </main>
 
     <footer>
