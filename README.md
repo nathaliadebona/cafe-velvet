@@ -1,119 +1,136 @@
 # ☕ Café Velvet
 
-Site fictício de uma cafeteria sofisticada em Florianópolis. Desenvolvido do zero em **HTML e CSS puro**, sem frameworks ou bibliotecas de front-end.
+Site institucional de uma cafeteria fictícia, com visual aconchegante e artesanal. O projeto nasceu como um exercício simples de HTML e CSS e foi **totalmente redesenhado** para registrar minha evolução como desenvolvedora front-end.
 
-> Projeto pessoal de estudo, construído como prática de fundamentos de front-end: estruturação semântica, estilização com flexbox e CSS Grid, tabelas, formulários e responsividade com media queries.
-
-<img width="1348" height="596" alt="image" src="https://github.com/user-attachments/assets/dbeedb18-d731-4a90-96b7-586a06461d97" />
-<img width="1350" height="593" alt="image" src="https://github.com/user-attachments/assets/9cd92125-ce18-4498-a9fe-1c61d0dcf14e" />
+🔗 **Demo:** [nathaliadebona.github.io/cafe-velvet](https://nathaliadebona.github.io/cafe-velvet/)
 
 ---
 
-## 🔗 Demo
+## Antes e depois
 
-https://nathaliadebona.github.io/cafe-velvet/
-`[link do site publicado]`
+Refiz as 5 páginas do zero: nova identidade visual, abordagem mobile-first, imagens otimizadas e acessibilidade revisada.
+
+### Home
+![Comparação da Home no desktop](docs/comparacao-home.webp)
+
+### Home no celular
+![Comparação da Home no celular](docs/comparacao-home-mobile.webp)
+
+### Sobre
+![Comparação da página Sobre](docs/comparacao-sobre.webp)
+
+### Cardápio
+![Comparação da página Cardápio](docs/comparacao-cardapio.webp)
+
+### Galeria
+![Comparação da página Galeria](docs/comparacao-galeria.webp)
+
+### Contato
+![Comparação da página Contato](docs/comparacao-contato.webp)
+
+### Resultados no Lighthouse (mobile, site publicado)
+
+Notas de Desempenho / Acessibilidade / Boas práticas / SEO:
+
+- **Home:** 99 / 86 / 96 / 91 → 92 / 100 / 100 / 100
+- **Sobre:** 70 / 93 / 96 / 91 → 97 / 100 / 100 / 100
+- **Cardápio:** 99 / 85 / 96 / 90 → 92 / 100 / 100 / 100
+- **Galeria:** 69 / 93 / 96 / 91 → 88 / 100 / 100 / 100
+- **Contato:** 89 / 87 / 96 / 90 → 99 / 100 / 100 / 100
+
+Destaques:
+
+- Acessibilidade, Boas práticas e SEO em **100 nas 5 páginas**
+- Peso das imagens: de **37,6 MB para cerca de 0,5 MB**
+- LCP da Galeria: de **58 s para 3,1 s**
+- LCP da Sobre: de **8,9 s para 2,4 s**
+- CLS do Contato: de **0,031 para 0,006**
+
+> **Nota honesta:** a nota de desempenho da Home e do Cardápio caiu de 99 para 92. A versão antiga quase não tinha fotos, então era leve por falta de conteúdo. A nova tem imagens de verdade e, mesmo assim, segue na faixa verde.
 
 ---
 
-## 📋 Sobre o projeto
+## Sobre o projeto
 
-Café Velvet é uma cafeteria aconchegante e sofisticada localizada em Florianópolis. O site apresenta a história da fundadora Marina Oliveira, os diferenciais da marca, o cardápio completo, uma galeria de fotos e uma página de contato com formulário — simulando um site institucional real.
+A Café Velvet é uma cafeteria fictícia em Florianópolis. O site apresenta a história da casa, o cardápio, a galeria de fotos e as formas de contato, com um estilo **aconchegante e artesanal**: tons de caramelo e creme, títulos em serifa e detalhes que lembram um caderno de receitas.
 
-O site é composto por 5 páginas com navegação entre elas, layout responsivo e identidade visual consistente baseada em tons quentes e tipografia elegante.
+## Funcionalidades
 
----
+- 5 páginas: Home, Sobre, Cardápio, Galeria e Contato
+- Layout **mobile-first**, adaptado para telas maiores
+- Menu em botão no celular, com atualização de `aria-expanded` e `aria-label`
+- Hero com imagem em arco, imagem circular e selo de "torra semanal"
+- Cardápio em lista com pontilhado entre o item e o preço
+- Galeria em mural com colunas CSS, com legendas sobre as fotos
+- Ícones SVG de linha
+- Formulário de contato estilizado
+- Favicon em SVG
+- Imagens em WebP, redimensionadas e com `width`/`height` definidos
+- Meta descriptions e SEO básico em todas as páginas
 
-## ✨ Funcionalidades
+## Tecnologias
 
-- 📄 **5 páginas completas** — Home, Sobre, Cardápio, Galeria e Contato
-- 📌 **Header fixo** — menu sempre visível durante a navegação
-- 🗂️ **Cardápio em tabelas** — três categorias com zebra striping para facilitar a leitura
-- 🖼️ **Galeria em grid** — 9 fotos organizadas em grade com `CSS Grid`
-- 📬 **Formulário de contato** — com validação nativa HTML5 (`required`, `type="email"`)
-- 📱 **Design responsivo** — adaptado para desktop, tablet e celular com dois breakpoints
+- HTML5 semântico
+- CSS3: variáveis (`:root`), flexbox, `columns`, `calc()`, unidades `rem`
+- JavaScript puro, só para o menu mobile
+- Google Fonts: Playfair Display, Lato e Caveat
 
----
-
-## 🛠️ Tecnologias
-
-- **HTML5** — marcação semântica
-- **CSS3** — Flexbox, CSS Grid, media queries, transições, `object-fit`
-- **Google Fonts** — tipografia (Playfair Display, Lato)
-
----
-
-## 📁 Estrutura do projeto
+## Estrutura
 
 ```
 cafe-velvet/
-├── home.html         # Página inicial
-├── sobre.html        # História e valores da marca
-├── cardapio.html     # Cardápio em tabelas por categoria
-├── galeria.html      # Grade de fotos do espaço e produtos
-├── contato.html      # Informações e formulário de contato
-├── estilos.css       # Estilos de todo o site
-└── imagens/          # Fotos do ambiente, produtos e fundadora
+├── index.html
+├── sobre.html
+├── cardapio.html
+├── galeria.html
+├── contato.html
+├── css/
+│   └── estilos.css
+├── js/
+│   └── menu.js
+├── imagens/        (fotos em WebP + favicon.svg)
+└── docs/           (imagens do antes e depois)
 ```
 
----
+## Paleta de cores
 
-## 🎨 Paleta de cores e tipografia
+- Fundo: `#FBF4EA`
+- Fundo alternativo: `#F4E8D6`
+- Detalhes: `#EBD7B9`
+- Destaques: `#C8864E`
+- Links e preços: `#964627`
+- Títulos: `#3B1F0E`
+- Texto: `#2C1A0E`
+- Texto suave: `#6B4A36`
+- Bordas: `#D9BE98`
 
-| Uso | Cor |
-|---|---|
-| Principal (marrom escuro) | `#3B1F0E` |
-| Secundária (caramelo) | `#C8864E` |
-| Fundo (creme) | `#FAF3EB` |
-| Texto | `#2C1A0E` |
-| Destaque (bege dourado) | `#E8C99A` |
+## O que aprendi no redesign
 
-**Tipografia:** [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) (títulos), [Lato](https://fonts.google.com/specimen/Lato) (corpo e UI)
+- **Mobile-first:** começar pelo celular e só depois ajustar para telas maiores com `@media`
+- **`rem` e variáveis CSS:** tamanhos e cores centralizados, fáceis de manter
+- **Posicionamento:** `position: absolute` dentro de containers `relative` para sobrepor imagens e o selo
+- **Especificidade:** entender por que uma regra "não pega" e como resolver sem `!important`
+- **Layout:** flexbox, `columns` com `break-inside: avoid` e `object-fit` nas imagens
+- **Acessibilidade:** `aria-expanded`, `aria-current`, SVGs decorativos com `aria-hidden` e cálculo de contraste de cores
+- **Performance:** converter para WebP, redimensionar, usar `loading="lazy"` e definir `width`/`height` para evitar saltos de layout
+- **SEO:** `<meta name="description">` em cada página
+- **Medição:** usar o Lighthouse para comparar o antes e o depois com números
 
----
-
-## 🧠 Aprendizados
-
-Este projeto foi construído em etapas, como prática progressiva de front-end:
-
-- **Estrutura semântica** — uso correto de `header`, `nav`, `main`, `section`, `figure`, `footer`
-- **Tabelas** — `thead`, `tbody`, `th` com `scope`, zebra striping com `nth-child(even)`
-- **Formulários** — `label`, `input`, `textarea`, validação nativa com `required` e `type="email"`
-- **Flexbox** — layouts de header, cards, seções lado a lado e footer
-- **CSS Grid** — galeria de imagens em grade responsiva com `grid-template-columns`
-- **`object-fit` e `object-position`** — controle de proporção e recorte de imagens
-- **Media queries** — responsividade com breakpoints em 768px e 480px
-- **Reutilização de classes** — mesma classe aplicada em múltiplas páginas para consistência visual
-
----
-
-## 🚀 Como rodar o projeto
-
-Não há dependências ou build — é só HTML e CSS puro.
+## Como rodar
 
 ```bash
-# Clone o repositório
 git clone https://github.com/nathaliadebona/cafe-velvet.git
-
-# Entre na pasta
-cd cafe-velvet
-
-# Abra o home.html no navegador
 ```
 
-Ou, se preferir, use a extensão **Live Server** do VS Code para rodar com recarregamento automático.
+Depois, abra o `index.html` no navegador (ou use a extensão Live Server do VS Code).
 
----
+## Autoria
 
-## 👩‍💻 Autoria
+Feito por **Nathália de Bona**.
 
-Desenvolvido por **Nathália de Bona** como projeto de estudo em front-end.
+- GitHub: [github.com/nathaliadebona](https://github.com/nathaliadebona)
+- Portfólio: [nathaliadebona.github.io/portfolio](https://nathaliadebona.github.io/portfolio/)
 
-Github https://github.com/nathaliadebona
-Portfólio https://nathaliadebona.github.io/portfolio/
+## Licença
 
----
-
-## 📄 Licença
-
-Este é um projeto de estudo, livre para consulta e aprendizado.
+Projeto de estudo, sem fins comerciais. As fotos são apenas ilustrativas.
