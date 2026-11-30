@@ -562,51 +562,101 @@ main {
     font-size: 2rem;
 }
 
-.itens {
-    padding: 30px
+/* Página Cardápio */
+.cardapio-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 2rem 1.25rem 0.5rem;
 }
 
-.itens > h2 {
-    font-family: 'Playfair Display';
-    color: #C8864E;
-    margin-bottom: 10px;
-    padding: 12px;
+.categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2.5rem;
+    max-width: 73rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
 }
 
-.itens > table {
+.categoria figure {
+    position: relative;
+    max-width: 25rem;
+    min-height: 26rem;
+    margin: 0 auto;
+}
+
+.categoria img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
     width: 100%;
-    border-collapse: collapse;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1.75rem;
 }
 
-th {
-    background-color: #3B1F0E;
-    color: #FAF3EB;
-    padding: 10px;
-    text-align: left;
+#bebidas img {
+    border-radius: 12.5rem 12.5rem 1.75rem 1.75rem;
 }
 
-td {
-    padding: 10px;
-    border-bottom: 1px solid #E8C99A;
+.cardapio-lista {
+    padding: 2.5rem 1.375rem;
+    border: 0.1rem dashed var(--cor-destaques);
+    border-radius: 2rem;
+    background-color: var(--cor-fundo-alt);
 }
 
-tr:nth-child(even) {
-    background-color: #eee1d4;
+.cardapio-lista h2 {
+    margin-bottom: 1.5rem;
+    font-family: 'Playfair Display';
+    font-size: 2rem;
+    color: var(--cor-titulos);
 }
 
-table th:nth-child(1),
-table td:nth-child(1) {
-    width: 20%;
+.cardapio-lista ul {
+    list-style: none;
 }
 
-table th:nth-child(2),
-table td:nth-child(2) {
-    width: 65%;
+.cardapio-lista li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.8rem 0;
 }
 
-table th:nth-child(3),
-table td:nth-child(3) {
-    width: 15%;
+.item-info {
+    flex: 0 1 72%;
+}
+
+.item-info h3 {
+    font-family: 'Lato';
+    font-size: 1.1875rem;
+    font-weight: bold;
+    color: var(--cor-titulos);
+}
+
+.item-info p {
+    font-family: 1rem;
+    line-height: 1.5;
+    color: var(--cor-texto-suave);
+}
+
+.item-pontilhado {
+    flex: 1 1 1rem;
+    min-width: 1rem;
+    border-bottom: 0.125rem dotted var(--cor-destaques);
+}
+
+.item-preco {
+    font-family: 'Playfair Display';
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--cor-links-precos);
+    white-space: nowrap;
 }
 
 .galeria {
@@ -906,6 +956,26 @@ address {
         bottom: 1.75rem;
         left: 1.75rem;
         font-size: 1.875rem;
+    }
+
+    /* Página Cardápio */
+    .categoria {
+        flex-direction: row;
+        gap: 3rem;
+    }
+
+    #alimentos {
+        flex-direction: row-reverse;
+    }
+
+    .categoria figure {
+        flex: 0 1 25rem;
+    }
+
+    .cardapio-lista {
+        flex: 1;
+        min-width: 0;
+        padding: 2.5rem 2.75rem;
     }
 }
  
